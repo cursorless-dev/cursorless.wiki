@@ -1,4 +1,23 @@
+## Scope types
+- "char"
+- "word"
+- "token"
+- "line"
+- "sentence"
+- "paragraph"
+- "funk", "class", "state", etc
+- "char dollar"
+- "instance" (expands to cursor token)
+- "instance air"
+- "reference" (expands to cursor token)
+- "reference air"
+- "round"
+- "pair" (matches any of "round", "square" etc)
+- "file"
+
 ## Grammatical constructions
+In these examples, "line", "funk", and "class" could be any of the above scope types.
+
 - "air"
 - "past air"
 - "air past bat"
@@ -72,20 +91,3 @@
 - "past first line before funk"
 - "lines past first funk before class"
 - "every line past first funk before class"
-
-## Scope types
-- "char"
-- "word"
-- "token"
-- "line"
-- "sentence"
-- "paragraph"
-- "funk", "class", "state", etc
-- "char dollar"
-- "instance" (expands to cursor token)
-- "instance air"
-- "reference" (expands to cursor token)
-- "reference air"
-- "round"
-- "pair" (matches any of "round", "square" etc)
-- "file"
