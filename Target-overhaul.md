@@ -91,3 +91,7 @@ In these examples, "line", "funk", and "class" could be any of the above scope t
 - "past first line before funk"
 - "lines past first funk before class"
 - "every line past first funk before class"
+- "past first line after class"
+- "past first line in next class"
+- "past last line in next class"
+- "past second line in class"
