@@ -95,3 +95,8 @@ In these examples, "line", "funk", and "class" could be any of the above scope t
 - "past first line in next class"
 - "past last line in next class"
 - "past second line in class"
+
+## Questions
+- How do these modifiers interact with other modifiers?
+  - "reversed"
+  - "snipify T with holes T[]"
