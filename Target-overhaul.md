@@ -95,6 +95,7 @@ In these examples, "line", "funk", and "class" could be any of the above scope t
 - "past first line in next class"
 - "past last line in next class"
 - "past second line in class"
+- "past first line in second funk in next class"
 
 ## Questions
 - How do these modifiers interact with other modifiers?
