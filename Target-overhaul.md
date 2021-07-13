@@ -6,11 +6,12 @@
 - "sentence"
 - "paragraph"
 - "funk", "class", "state", etc
-- "char dollar"
-- "instance" (expands to cursor token)
-- "instance air"
+- "glyph dollar"
+- "instance" (expands to containing token if input has zero width)
+- "instance air" => better to use just "air"?
 - "reference" (expands to cursor token)
 - "reference air"
+- "global reference air"
 - "round"
 - "pair" (matches any of "round", "square" etc)
 - "file"
