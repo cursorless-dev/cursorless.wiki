@@ -8,7 +8,7 @@
 - "funk", "class", "state", etc
 - "glyph dollar"
 - "instance" (expands to containing token if input has zero width)
-- "instance air" => better to use just "air"?
+- "instance air" => better to use just "air"? Maybe not because that might cause ambiguity with "first five <scope>" vs "first [instance] five".  Tho maybe this is actually fine?
 - "reference" (expands to cursor token)
 - "reference air"
 - "global reference air"
