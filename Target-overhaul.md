@@ -104,3 +104,10 @@ In these examples, "line", "funk", and "class" could be any of the above scope t
 - How do these modifiers interact with other modifiers?
   - "reversed"
   - "snipify T with holes T[]"
+
+## Examples where we want zipping semantics
+Do we want instead to use “square-ify round” or “square-ify bound round”?
+
+How to do this while staying within jq world?
+- “Change bound round to square”
+- “Insert count before every line”
