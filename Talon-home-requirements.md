@@ -1,6 +1,6 @@
 If you are using [knausj](https://github.com/knausj85/knausj_talon), you can safely ignore this document.
 
-If you'd like to use Cursorless Talon without knausj, you'll need the following:
+If you'd like to use Cursorless Talon without knausj, you'll need the following somewhere in your talon home directory:
 
 ## Hard requirements
 * [Vscode command client](https://github.com/knausj85/knausj_talon/tree/master/apps/vscode/command_client)
