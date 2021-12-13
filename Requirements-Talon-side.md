@@ -1,10 +1,10 @@
 To use cursorless with Talon the following is needed
-* command server client 
-* capture: <user.any_alphanumeric_key>
+* [Vscode command client](https://github.com/knausj85/knausj_talon/tree/master/apps/vscode/command_client)
+* capture: [<user.any_alphanumeric_key>](https://github.com/knausj85/knausj_talon/blob/c80cf0f9495b0b8b4594764e827e1355101ca2ba/code/keys.py#L76)
 
 Requirement to use the homophones action
-* action: actions.user.homophones_get(word: str) -> list[str]
+* action: [actions.user.homophones_get(word: str) -> list[str]](https://github.com/knausj85/knausj_talon/blob/c80cf0f9495b0b8b4594764e827e1355101ca2ba/code/homophones.py#L198)
 
 Requirements to use the format action
-* capture: <user.formatters>
-* action: actions.user.reformat_text(text: str, formatters: str) -> str
+* capture: [<user.formatters>](https://github.com/knausj85/knausj_talon/blob/c80cf0f9495b0b8b4594764e827e1355101ca2ba/code/formatters.py#L177)
+* action: [actions.user.reformat_text(text: str, formatters: str) -> str](https://github.com/knausj85/knausj_talon/blob/c80cf0f9495b0b8b4594764e827e1355101ca2ba/code/formatters.py#L272)
