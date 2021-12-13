@@ -3,10 +3,16 @@ If you are using [knausj](https://github.com/knausj85/knausj_talon), you can saf
 If you'd like to use Cursorless Talon without knausj, you'll need the following somewhere in your talon home directory:
 
 ## Hard requirements
+
+Cursorless won't work at all unless you have the following:
+
 * [Vscode command client](https://github.com/knausj85/knausj_talon/tree/master/apps/vscode/command_client)
 * capture: [<user.any_alphanumeric_key>](https://github.com/knausj85/knausj_talon/blob/c80cf0f9495b0b8b4594764e827e1355101ca2ba/code/keys.py#L76)
 
 ## Action-specific requirements
+
+There are a couple Cursorless actions which have their own requirements.  If you don't have the following, cursorless will still work fine, you just won't be able to use the given action.
+
 ### "phones"
 * action: [actions.user.homophones_get(word: str) -> list[str]](https://github.com/knausj85/knausj_talon/blob/c80cf0f9495b0b8b4594764e827e1355101ca2ba/code/homophones.py#L198)
 
