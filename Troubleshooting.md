@@ -1,4 +1,4 @@
-Here are a list of common issues you might encounter, along with solutions
+Here are a list of common issues you might encounter, along with possible solutions:
 
 ### Typing a letter after a cursorless command
 
