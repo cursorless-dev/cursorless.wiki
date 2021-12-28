@@ -14,7 +14,7 @@ Due to the way that cursorless allows you to omit marks (eg `"take funk"` instea
 
 A similar ambiguity can arise if you use the default color name for `red` and the default letter name for `r` mapped in knausj, both of which are `"red"`.  In this case, if you say `"clear red air"`, it could be interpreted as either of the following:
 
-* `"clear red"` (referring to hat over `r`), followed by `"air"` (to type the letter `a`), or
+* `"clear red"` (referring to token with a gray hat over `r`), followed by `"air"` (to type the letter `a`), or
 * `"clear red air"` (referring to the red hat over an `a`).
 
 Most of the time you’ll mean the latter, and that is how talon will interpret the command.  But occasionally you’ll want the former.  As above, you have a couple of options:
