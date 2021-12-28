@@ -17,7 +17,7 @@ A similar ambiguity can arise if you use the default color name for `red` and th
 * `"clear red"` (referring to token with a gray hat over `r`), followed by `"air"` (to type the letter `a`), or
 * `"clear red air"` (referring to the red hat over an `a`).
 
-Most of the time you’ll mean the latter, and that is how talon will interpret the command.  But occasionally you’ll want the former.  As above, you have a couple of options:
+Most of the time you’ll mean the latter, and that is how talon will interpret the command.  But occasionally you’ll want the former.  As above, you have a few options:
 
 - **Option 1**: pause after `"clear red"` so that it is broken into two separate command phrases `"clear red"`, then `"air"`
 - **Option 2**: change `r` to be eg `"risk"` or `"ram"` in your talon alphabet to avoid the conflict
