@@ -6,7 +6,11 @@ Cursorless's major direction can be summed up as follows:
 
 This direction will enable levels of efficiency that aren't possible using today's keyboard-driven interfaces. Let's break down each component of the above statement.
 
-## "programming language"
+## "spoken programming language"
+
+There's two aspects here: one is "programming language", and the second is "spoken ... language". Let's take each in turn
+
+### "programming language"
 
 Today, cursorless targets are flat, enabling only a single modifier to be applied to a given mark, eg `"funk air"`. We intend to make cursorless modifiers [fully compositional](https://github.com/pokey/cursorless-vscode/issues/69), so that they can be joined into long chains. Examples include:
 
@@ -19,7 +23,7 @@ In addition to these inline chained targets, the targets can be stored in an [in
 
 See the [tracker project](https://github.com/pokey/cursorless-vscode/projects/1) for more info.
 
-## "spoken ... language"
+### "spoken ... language"
 
 Because cursorless is spoken, there is the opportunity for users to speak in long continuous sentences, rather than short, choppy commands. Although it is possible to issue fairly long phrases today, there are still limitations due to the way that cursorless handles its targets today. A great example of this limitation is described in [#414](https://github.com/pokey/cursorless-vscode/issues/414). The best way to understand the type of limitations that exist today is to take a look at the [tracker project](https://github.com/pokey/cursorless-vscode/projects/2).
 
