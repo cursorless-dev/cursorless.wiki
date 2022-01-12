@@ -1,6 +1,12 @@
-Cursorless will become a spoken programming language enabling large-scale, structurally aware voice-controlled code generation and refactoring. The primary goal is to enable levels of efficiency that aren't possible using today's keyboard-driven interfaces.
+# The big picture
 
-# Programming language
+Cursorless's major direction can be summed up as follows:
+
+> Cursorless will become a spoken programming language enabling large-scale, structurally aware voice-controlled code generation and refactoring.
+
+This direction will enable levels of efficiency that aren't possible using today's keyboard-driven interfaces. Let's break down each component of the above statement.
+
+## "programming language"
 
 Today, cursorless targets are flat, enabling only a single modifier to be applied to a given mark, eg `"funk air"`. We intend to make cursorless modifiers [fully compositional](https://github.com/pokey/cursorless-vscode/issues/69), so that they can be joined into long chains. Examples include:
 
@@ -13,13 +19,13 @@ In addition to these inline chained targets, the targets can be stored in an [in
 
 See the [tracker project](https://github.com/pokey/cursorless-vscode/projects/1) for more info.
 
-# Spoken language
+## "spoken ... language"
 
 Because cursorless is spoken, there is the opportunity for users to speak in long continuous sentences, rather than short, choppy commands. Although it is possible to issue fairly long phrases today, there are still limitations due to the way that cursorless handles its targets today. A great example of this limitation is described in [#414](https://github.com/pokey/cursorless-vscode/issues/414). The best way to understand the type of limitations that exist today is to take a look at the [tracker project](https://github.com/pokey/cursorless-vscode/projects/2).
 
 Beyond just removing technical limitations, an important aspect of attaining fluency is education. The learning curve of cursorless can be quite daunting, so we have [several efforts](https://github.com/pokey/cursorless-vscode/projects/3) in place to enable new users to get up to speed much faster and existing users to take their abilities with cursorless to the next level. In particular, the [cursorless tutorial](https://github.com/pokey/cursorless-vscode/pull/360) will give users hands-on experience editing real code and text using cursorless, and our [regular videos](https://www.youtube.com/channel/UCML02pamUSxtbwAcrUdVmXg) will also help users see cursorless in action and understand new features and concepts.
 
-# Large-scale
+## "large-scale"
 
 There are two primary ways in which cursorless will be able to perform large-scale transformations.
 
@@ -27,12 +33,12 @@ There are two primary ways in which cursorless will be able to perform large-sca
 
 ## Enhanced multiple cursor operation
 
-# Structurally aware
+## "structurally aware"
 
 - new scope types project
 - snippets with holes like agda
 
-# Code generation
+## "code generation"
 
 - snippets enabling constructive
 - plopjs thing
