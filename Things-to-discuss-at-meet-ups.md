@@ -1,0 +1,1 @@
+- [ ] https://github.com/pokey/cursorless-vscode/issues/442
