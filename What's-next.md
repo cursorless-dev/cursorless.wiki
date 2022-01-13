@@ -12,6 +12,8 @@ There's two aspects here: one is "programming language", and the second is "spok
 
 ### "programming language"
 
+Today's cursorless grammar will become a full-fledged programming language inspired by [jq](https://stedolan.github.io/jq/). In the same way that jq enables powerful one-liners, which can easily grow into longer programs, we'd like cursorless commands to function like powerful "spoken one-liners", but also be chained into larger scale "spoken programs" that can transform your code in semantically rich ways by leveraging cursorless's deep integration with [tree-sitter](https://tree-sitter.github.io/tree-sitter/) and vscode.
+
 Today, cursorless targets are flat, enabling only a single modifier to be applied to a given mark, eg `"funk air"`. We intend to make cursorless modifiers [fully compositional](https://github.com/pokey/cursorless-vscode/issues/69), so that they can be joined into long chains. Examples include:
 
 - `"first line [in] every funk"`
@@ -25,17 +27,31 @@ See the [tracker project](https://github.com/pokey/cursorless-vscode/projects/1)
 
 ### "spoken ... language"
 
-Because cursorless is spoken, there is the opportunity for users to speak in long continuous sentences, rather than short, choppy commands. Although it is possible to issue fairly long phrases today, there are still limitations due to the way that cursorless handles its targets today. A great example of this limitation is described in [#414](https://github.com/pokey/cursorless-vscode/issues/414). The best way to understand the type of limitations that exist today is to take a look at the [tracker project](https://github.com/pokey/cursorless-vscode/projects/2).
+Because cursorless is spoken, there is the opportunity for users to speak in long continuous sentences, rather than short, choppy commands. Although it is possible to issue fairly long phrases today, there are still limitations due to the way that cursorless handles its targets today. A great example of this limitation is described in [#414](https://github.com/pokey/cursorless-vscode/issues/414). The best way to understand the type of limitations that exist today and how we plan to address them is to take a look at the [tracker project](https://github.com/pokey/cursorless-vscode/projects/2).
 
-Beyond just removing technical limitations, an important aspect of attaining fluency is education. The learning curve of cursorless can be quite daunting, so we have [several efforts](https://github.com/pokey/cursorless-vscode/projects/3) in place to enable new users to get up to speed much faster and existing users to take their abilities with cursorless to the next level. In particular, the [cursorless tutorial](https://github.com/pokey/cursorless-vscode/pull/360) will give users hands-on experience editing real code and text using cursorless, and our [regular videos](https://www.youtube.com/channel/UCML02pamUSxtbwAcrUdVmXg) will also help users see cursorless in action and understand new features and concepts.
+Beyond just removing technical limitations, an important aspect of attaining fluency is education. The learning curve for cursorless can be quite daunting, so we have [several efforts](https://github.com/pokey/cursorless-vscode/projects/3) underway to enable new users to get up to speed much faster, and existing users to rapidly improve fluency. In particular, the [cursorless tutorial](https://github.com/pokey/cursorless-vscode/pull/360) will give users hands-on experience editing real code and text using cursorless, and our [regular videos](https://www.youtube.com/channel/UCML02pamUSxtbwAcrUdVmXg) will also help users see cursorless in action and understand new features and concepts.
 
 ## "large-scale"
 
 There are two primary ways in which cursorless will be able to perform large-scale transformations.
 
-## Operating on multiple files simultaneously
+### Enhanced multiple cursor operation
 
-## Enhanced multiple cursor operation
+One of the great ironies with cursorless is that it is most powerful when used with multiple cursors. Using multiple cursors without cursorless can be like herding cats. The problem is that the operations supported by your editor are often too low level to work correctly at each cursor. For example let's say I have three strings on my clipboard, and I want them to replace each of the following strings:
+
+```typescript
+a = "hello world";
+b = "high";
+c = "I am a big old string";
+```
+
+Assuming I have a cursor in each string, with cursorless I can just say `"paste to string"`.
+
+We'd like to expand this power further by introducing new scope types and actions, as well as expanding support for operations that are specifically targeted at multiple cursor manipulation.
+
+Check out the [tracker project](https://github.com/pokey/cursorless-vscode/projects/7) for more details
+
+### Operating on multiple files simultaneously
 
 ## "structurally aware"
 
