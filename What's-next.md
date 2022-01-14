@@ -29,7 +29,13 @@ See the [tracker project](https://github.com/pokey/cursorless-vscode/projects/1)
 
 Because cursorless is spoken, there is the opportunity for users to speak in long continuous sentences, rather than short, choppy commands. Although it is possible to issue fairly long phrases today, there are still some limitations. A great example is `"bring"`ing a piece of code [while modifying it in the same breath](https://github.com/pokey/cursorless-vscode/issues/414). See the [tracker project](https://github.com/pokey/cursorless-vscode/projects/2) for more on how we intend to improve the fluency with which users can operate Cursorless.
 
-Beyond just removing technical limitations, an important aspect of attaining fluency is education. The learning curve for cursorless can be daunting, so we have [several efforts](https://github.com/pokey/cursorless-vscode/projects/3) underway to enable new users to get up to speed much faster, and for existing users to rapidly improve fluency. In particular, the [cursorless tutorial](https://github.com/pokey/cursorless-vscode/pull/360) will give users hands-on experience editing real code and text using cursorless, and our [regular videos](https://www.youtube.com/channel/UCML02pamUSxtbwAcrUdVmXg) will also help users see cursorless in action and understand new features and concepts. To help users feel comfortable experimenting with long command chains, we intend to support a phrase-level snapshot-based [undo operation](https://github.com/pokey/cursorless-vscode/issues/317) that will allow a user to easily revert every operation performed by a single phrase, no matter how many files it touched.
+Beyond just removing technical limitations, an important aspect of attaining fluency is education. The learning curve for cursorless can be daunting, so we have [several efforts](https://github.com/pokey/cursorless-vscode/projects/3) underway to enable new users to get up to speed much faster, and for existing users to rapidly improve fluency. In particular,
+
+- the [cursorless tutorial](https://github.com/pokey/cursorless-vscode/pull/360) will give users hands-on experience editing real code and text using cursorless,
+- our [regular videos](https://www.youtube.com/channel/UCML02pamUSxtbwAcrUdVmXg) will help users see cursorless in action and understand new features and concepts, and
+- a [phrase-level undo](https://github.com/pokey/cursorless-vscode/issues/317) will help users experiment with impunity.
+
+See the [education tracker project](https://github.com/pokey/cursorless-vscode/projects/3) for more.
 
 ## "large-scale, structurally aware"
 
@@ -49,11 +55,11 @@ Assuming I have a cursor in each string, with cursorless I can just say `"paste 
 
 We'd like to expand this power further by introducing new scope types and actions, as well as expanding support for operations that are specifically targeted at multiple cursor manipulation.
 
-Check out the [tracker project](https://github.com/pokey/cursorless-vscode/projects/7) for more details
+Check out the [tracker project](https://github.com/pokey/cursorless-vscode/projects/7) for more details.
 
 ### Operating on multiple files simultaneously
 
-We'd also like to extend the powers of cursorless beyond operations within a single file. One of our inspirations for this type of operation is [Plop](https://plopjs.com/), a "micro-generator framework" that allows parametrized operations across multiple files. The [bookmarks](https://github.com/pokey/cursorless-vscode/issues/46) described above could be stitched together into a combined bookmark that spans multiple files. Each component of the combined bookmark can indicate how new items are inserted using a [stable snippet](https://github.com/pokey/cursorless-vscode/issues/443) with [smart holes](https://github.com/pokey/cursorless-vscode/issues/445).
+We'd also like to extend the powers of cursorless beyond operations in a single file. One of our inspirations is [Plop](https://plopjs.com/), a "micro-generator framework" that allows parametrized operations across multiple files. In Cursorless, the [bookmarks](https://github.com/pokey/cursorless-vscode/issues/46) described above could be stitched together into a combined bookmark that spans multiple files. Each component of the combined bookmark can indicate how new items are inserted using a [stable snippet](https://github.com/pokey/cursorless-vscode/issues/443) with [smart holes](https://github.com/pokey/cursorless-vscode/issues/445).
 
 For example, notice [how](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/src/core/constants.ts#L8) much [boilerplate](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L159-L161) is [needed](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L341) to [add](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L324-L326) a [cursorless](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L255) [hat](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L200-L202) [color](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L238-L240). By getting users comfortable with applying syntactic transformations and constructing [lightweight snippets](https://github.com/pokey/cursorless-vscode/pull/310) as part as their daily workflows, building large-scale, semantically rich transformations will become second nature, rather than a chore.
 
@@ -61,7 +67,7 @@ See the [tracker project](https://github.com/pokey/cursorless-vscode/projects/8)
 
 # What else are we working on?
 
-In addition to the big picture efforts above, we have several other projects under way to continue to improve cursorless.
+In addition to the big picture efforts above, we have several other projects underway to continue to improve cursorless.
 
 ## [Cursorless everywhere](https://github.com/pokey/cursorless-vscode/projects/6)
 
