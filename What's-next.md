@@ -39,9 +39,9 @@ See the [education tracker project](https://github.com/pokey/cursorless-vscode/p
 
 ## "large-scale, structurally aware"
 
-There are two primary ways in which cursorless will be able to perform large-scale transformations.
+There are two main directions here:
 
-### Enhanced multiple cursor operation
+### Smart multiple cursors
 
 One of the great ironies with cursorless is that it is most powerful when used with multiple cursors. Using multiple cursors without cursorless can be like herding cats. The problem is that the operations supported by your editor are often too low level to work correctly at each cursor. For example, let's say I have three strings on my clipboard, and I want them to replace each of the following strings:
 
