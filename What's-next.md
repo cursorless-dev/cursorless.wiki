@@ -58,3 +58,17 @@ We'd also like to extend the powers of cursorless beyond operations within a sin
 For example, notice [how](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/src/core/constants.ts#L8) much [boilerplate](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L159-L161) is [needed](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L341) to [add](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L324-L326) a [cursorless](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L255) [hat](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L200-L202) [color](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L238-L240). By getting users comfortable with applying syntactic transformations and constructing [lightweight snippets](https://github.com/pokey/cursorless-vscode/pull/310) as part as their daily workflows, building large-scale, semantically rich transformations will become second nature, rather than a chore.
 
 See the [tracker project](https://github.com/pokey/cursorless-vscode/projects/8) for more about this and other new modes of interaction we have planned for cursorless.
+
+# What else are we working on?
+
+## Cursorless everywhere
+
+Today, cursorless is restricted to editing text in VSCode. We'd like to expand the places where the cursorless grammar can be used, both within VSCode and withoutToday, cursorless is restricted to editing text in VSCode. We'd like to expand the places where the cursorless grammar can be used, both within VSCode and without.
+
+## A bit of polish
+
+The cursorless code base is quite stable, due to its extensive suite of >1000 tests. However, it is still a bit rough around the edges in a few places. We'd like to remove the surprises, and get Cursorless to the point where it always does exactly what you'd expect, and you never have to clean up after it (which is rare, but still happens here and there 😊).
+
+## Improve contributor experience
+
+We'd like to make it easy for anyone to roll up their sleeves and hack on cursorless. The cursorless code base is strongly typed, modular, and fairly well documented, but can still be a bit daunting for new contributors. We'd like to create a proper documentation hub, including an internal API reference, videos, architecture overviews, etc.
