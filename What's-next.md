@@ -41,6 +41,14 @@ See the [education tracker project](https://github.com/pokey/cursorless-vscode/p
 
 There are two main directions here:
 
+### Cross-file operations
+
+We'd like to extend the powers of cursorless beyond operations in a single file. One of our inspirations is [Plop](https://plopjs.com/), a "micro-generator framework" that allows parametrized operations across multiple files. In Cursorless, the [bookmarks](https://github.com/pokey/cursorless-vscode/issues/46) described above could be stitched together into a combined bookmark that spans multiple files. Each component of the combined bookmark can indicate how new items are inserted using a [stable snippet](https://github.com/pokey/cursorless-vscode/issues/443) with [smart holes](https://github.com/pokey/cursorless-vscode/issues/445).
+
+For example, notice [how](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/src/core/constants.ts#L8) much [boilerplate](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L159-L161) is [needed](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L341) to [add](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L324-L326) a [cursorless](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L255) [hat](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L200-L202) [color](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L238-L240). By getting users comfortable with applying syntactic transformations and constructing [lightweight snippets](https://github.com/pokey/cursorless-vscode/pull/310) as part as their daily workflows, building large-scale, semantically rich transformations will become second nature, rather than a chore.
+
+See the [tracker project](https://github.com/pokey/cursorless-vscode/projects/8) for more about this and other new modes of interaction we have planned for cursorless.
+
 ### Smart multiple cursors
 
 One of the great ironies with cursorless is that it is most powerful when used with multiple cursors. Using multiple cursors without cursorless can be like herding cats. The operations supported by your editor are often too low level to work correctly at each cursor. For example, say I have three strings on my clipboard, and I want them to replace each of the following strings:
@@ -56,14 +64,6 @@ Assuming I have a cursor in each string, with cursorless I can just say `"paste 
 We'd like to expand this power further by introducing new scope types and actions, as well as adding new operations to precisely control large numbers of cursors by voice.
 
 Check out the [tracker project](https://github.com/pokey/cursorless-vscode/projects/7) for more details.
-
-### Cross-file operations
-
-We'd also like to extend the powers of cursorless beyond operations in a single file. One of our inspirations is [Plop](https://plopjs.com/), a "micro-generator framework" that allows parametrized operations across multiple files. In Cursorless, the [bookmarks](https://github.com/pokey/cursorless-vscode/issues/46) described above could be stitched together into a combined bookmark that spans multiple files. Each component of the combined bookmark can indicate how new items are inserted using a [stable snippet](https://github.com/pokey/cursorless-vscode/issues/443) with [smart holes](https://github.com/pokey/cursorless-vscode/issues/445).
-
-For example, notice [how](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/src/core/constants.ts#L8) much [boilerplate](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L159-L161) is [needed](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L341) to [add](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L324-L326) a [cursorless](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L255) [hat](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L200-L202) [color](https://github.com/pokey/cursorless-vscode/blob/fc5057acd10cf2e644ff815a8e384f9ac03f5a8a/package.json#L238-L240). By getting users comfortable with applying syntactic transformations and constructing [lightweight snippets](https://github.com/pokey/cursorless-vscode/pull/310) as part as their daily workflows, building large-scale, semantically rich transformations will become second nature, rather than a chore.
-
-See the [tracker project](https://github.com/pokey/cursorless-vscode/projects/8) for more about this and other new modes of interaction we have planned for cursorless.
 
 # What else are we working on?
 
