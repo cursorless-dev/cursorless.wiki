@@ -4,7 +4,7 @@ Cursorless's major direction can be summed up as follows:
 
 > Cursorless will become a spoken programming language enabling large-scale, structurally aware voice-controlled code generation and refactoring.
 
-This direction will enable levels of efficiency that aren't possible using today's keyboard-driven interfaces. Let's break down each component of the above statement.
+The goal is to enable levels of efficiency that aren't possible using today's keyboard-driven interfaces. Let's break down each component of the above statement.
 
 ## "spoken programming language"
 
