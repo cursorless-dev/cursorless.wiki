@@ -51,7 +51,7 @@ See the [tracker project](https://github.com/pokey/cursorless-vscode/projects/8)
 
 ### Smart multiple cursors
 
-One of the great ironies with cursorless is that it is most powerful when used with multiple cursors. Using multiple cursors without cursorless can be like herding cats. The operations supported by your editor are often too low level to work correctly at each cursor. For example, say I have three strings on my clipboard, and I want them to replace each of the following strings:
+Ironically, cursorless becomes most powerful when used with multiple cursors. Multiple cursors without cursorless can feel like herding cats, because the operations supported by your editor are often too low level to work correctly at each cursor. For example, say I have three strings on my clipboard, and I want them to replace each of the following strings:
 
 ```typescript
 a = "hello world";
