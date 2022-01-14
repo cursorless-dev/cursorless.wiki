@@ -37,7 +37,7 @@ There are two primary ways in which cursorless will be able to perform large-sca
 
 ### Enhanced multiple cursor operation
 
-One of the great ironies with cursorless is that it is most powerful when used with multiple cursors. Using multiple cursors without cursorless can be like herding cats. The problem is that the operations supported by your editor are often too low level to work correctly at each cursor. For example let's say I have three strings on my clipboard, and I want them to replace each of the following strings:
+One of the great ironies with cursorless is that it is most powerful when used with multiple cursors. Using multiple cursors without cursorless can be like herding cats. The problem is that the operations supported by your editor are often too low level to work correctly at each cursor. For example, let's say I have three strings on my clipboard, and I want them to replace each of the following strings:
 
 ```typescript
 a = "hello world";
