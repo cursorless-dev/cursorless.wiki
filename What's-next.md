@@ -61,14 +61,14 @@ See the [tracker project](https://github.com/pokey/cursorless-vscode/projects/8)
 
 # What else are we working on?
 
-## Cursorless everywhere
+## [Cursorless everywhere](https://github.com/pokey/cursorless-vscode/projects/6)
 
 Today, cursorless is restricted to editing text in VSCode. We'd like to expand the places where the cursorless grammar can be used, both within VSCode and withoutToday, cursorless is restricted to editing text in VSCode. We'd like to expand the places where the cursorless grammar can be used, both within VSCode and without.
 
-## A bit of polish
+## [A bit of polish](https://github.com/pokey/cursorless-vscode/projects/5)
 
 The cursorless code base is quite stable, due to its extensive suite of >1000 tests. However, it is still a bit rough around the edges in a few places. We'd like to remove the surprises, and get Cursorless to the point where it always does exactly what you'd expect, and you never have to clean up after it (which is rare, but still happens here and there 😊).
 
-## Improve contributor experience
+## [Improve contributor experience](https://github.com/pokey/cursorless-vscode/projects/4)
 
 We'd like to make it easy for anyone to roll up their sleeves and hack on cursorless. The cursorless code base is strongly typed, modular, and fairly well documented, but can still be a bit daunting for new contributors. We'd like to create a proper documentation hub, including an internal API reference, videos, architecture overviews, etc.
