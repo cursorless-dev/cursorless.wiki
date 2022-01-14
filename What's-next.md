@@ -43,7 +43,7 @@ There are two main directions here:
 
 ### Smart multiple cursors
 
-One of the great ironies with cursorless is that it is most powerful when used with multiple cursors. Using multiple cursors without cursorless can be like herding cats. The problem is that the operations supported by your editor are often too low level to work correctly at each cursor. For example, let's say I have three strings on my clipboard, and I want them to replace each of the following strings:
+One of the great ironies with cursorless is that it is most powerful when used with multiple cursors. Using multiple cursors without cursorless can be like herding cats. The operations supported by your editor are often too low level to work correctly at each cursor. For example, say I have three strings on my clipboard, and I want them to replace each of the following strings:
 
 ```typescript
 a = "hello world";
@@ -53,11 +53,11 @@ c = "I am a big old string";
 
 Assuming I have a cursor in each string, with cursorless I can just say `"paste to string"`.
 
-We'd like to expand this power further by introducing new scope types and actions, as well as expanding support for operations that are specifically targeted at multiple cursor manipulation.
+We'd like to expand this power further by introducing new scope types and actions, as well as adding new operations to precisely control large numbers of cursors by voice.
 
 Check out the [tracker project](https://github.com/pokey/cursorless-vscode/projects/7) for more details.
 
-### Operating on multiple files simultaneously
+### Cross-file operations
 
 We'd also like to extend the powers of cursorless beyond operations in a single file. One of our inspirations is [Plop](https://plopjs.com/), a "micro-generator framework" that allows parametrized operations across multiple files. In Cursorless, the [bookmarks](https://github.com/pokey/cursorless-vscode/issues/46) described above could be stitched together into a combined bookmark that spans multiple files. Each component of the combined bookmark can indicate how new items are inserted using a [stable snippet](https://github.com/pokey/cursorless-vscode/issues/443) with [smart holes](https://github.com/pokey/cursorless-vscode/issues/445).
 
