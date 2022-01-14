@@ -65,7 +65,7 @@ In addition to the big picture efforts above, we have several other projects und
 
 ## [Cursorless everywhere](https://github.com/pokey/cursorless-vscode/projects/6)
 
-Today, cursorless is restricted to editing text in VSCode. We'd like to expand the places where the cursorless grammar can be used, both within VSCode and withoutToday, cursorless is restricted to editing text in VSCode. We'd like to expand the places where the cursorless grammar can be used, both within VSCode and without.
+Today, cursorless is restricted to editing text in VSCode. We'd like to expand the places where the cursorless grammar can be used, both within VSCode and without.
 
 ## [A bit of polish](https://github.com/pokey/cursorless-vscode/projects/5)
 
