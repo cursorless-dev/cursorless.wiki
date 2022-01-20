@@ -83,4 +83,4 @@ We'd like to make it easy for anyone to roll up their sleeves and hack on cursor
 
 # What are the priorities?
 
-The issues in each of [the projects](https://github.com/pokey/cursorless-vscode/projects) mentioned above are ranked in priority order. In addition, [the milestones](https://github.com/pokey/cursorless-vscode/milestones?direction=asc&sort=title&state=open) give a detailed picture of our plans for the next couple months.
+[The milestones](https://github.com/pokey/cursorless-vscode/milestones?direction=asc&sort=title&state=open) give a detailed picture of our plans for the next couple months. In addition, the issues in each of [the projects](https://github.com/pokey/cursorless-vscode/projects) mentioned above are ranked in priority order.
