@@ -65,6 +65,14 @@ We'd like to expand this power further by introducing new scope types and action
 
 Check out the [tracker project](https://github.com/pokey/cursorless-vscode/projects/7) for more details.
 
+# How can you help?
+
+That's an easy one: [sponsor](https://github.com/sponsors/pokey) and [hack](https://github.com/pokey/cursorless-vscode/contribute)!
+
+# What are the priorities?
+
+[The milestones](https://github.com/pokey/cursorless-vscode/milestones?direction=asc&sort=title&state=open) give a detailed picture of our plans for the next couple months. In addition, the issues in each of [the projects](https://github.com/pokey/cursorless-vscode/projects) are ranked in priority order.
+
 # What else are we working on?
 
 In addition to the big picture efforts above, we have several other projects underway to continue to improve cursorless.
@@ -80,11 +88,3 @@ The cursorless code base is quite stable, due to its extensive suite of >1000 te
 ## [Improved contributor experience](https://github.com/pokey/cursorless-vscode/projects/4)
 
 We'd like to make it easy for anyone to roll up their sleeves and hack on cursorless. The cursorless code base is strongly typed, modular, and fairly well documented, but can still be a bit daunting for new contributors. We'd like to create a proper documentation hub, including an internal API reference, videos, architecture overviews, etc.
-
-# What are the priorities?
-
-[The milestones](https://github.com/pokey/cursorless-vscode/milestones?direction=asc&sort=title&state=open) give a detailed picture of our plans for the next couple months. In addition, the issues in each of [the projects](https://github.com/pokey/cursorless-vscode/projects) mentioned above are ranked in priority order.
-
-# Great! How do I help?
-
-That's an easy one: [sponsor](https://github.com/sponsors/pokey) and [hack](https://github.com/pokey/cursorless-vscode/contribute)!
