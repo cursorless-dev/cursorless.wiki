@@ -80,3 +80,7 @@ The cursorless code base is quite stable, due to its extensive suite of >1000 te
 ## [Improved contributor experience](https://github.com/pokey/cursorless-vscode/projects/4)
 
 We'd like to make it easy for anyone to roll up their sleeves and hack on cursorless. The cursorless code base is strongly typed, modular, and fairly well documented, but can still be a bit daunting for new contributors. We'd like to create a proper documentation hub, including an internal API reference, videos, architecture overviews, etc.
+
+# What are the priorities?
+
+The issues in each of [the projects](https://github.com/pokey/cursorless-vscode/projects) mentioned above are ranked in priority order. In addition, [the milestones](https://github.com/pokey/cursorless-vscode/milestones?direction=asc&sort=title&state=open) give a detailed picture of our plans for the next couple months.
