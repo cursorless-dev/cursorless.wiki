@@ -21,7 +21,7 @@ Today, cursorless targets are flat, enabling only a single modifier to be applie
 - `"first past fourth char [of] funk name"`
 - `"bring link to every reference to air as list"` (for creating a markdown list of GitHub links to every reference to a particular symbol)
 
-In addition, cursorless targets need to be [unified and enriched](https://github.com/pokey/cursorless-vscode/issues/210) with additional semantic information. These intermediate forms will enable short utterances to describe powerful modifier chains. When the needs of a transformation extend beyond the limits of what the user can say in a single phrase, the intermediate forms can be persisted across phrase boundaries, either by using an [enhanced `that` mark](https://github.com/pokey/cursorless-vscode/issues/466) for impromptu chains, or by [bookmarking](https://github.com/pokey/cursorless-vscode/issues/46) intermediate steps of a chain, or even by bookmarking the chain itself as a reusable pipeline component.
+In addition, our cursorless target representation needs to be [unified and enriched](https://github.com/pokey/cursorless-vscode/issues/210) with additional semantic information for use as an intermediate form in our compositional pipelines. These rich targets will also enable us to create complex transformations that cross phrase boundaries, either by using an [enhanced `that` mark](https://github.com/pokey/cursorless-vscode/issues/466) for impromptu chains, or by [bookmarking](https://github.com/pokey/cursorless-vscode/issues/46) intermediate steps of a chain, or even by bookmarking the chain itself as a reusable pipeline component.
 
 See the [tracker project](https://github.com/pokey/cursorless-vscode/projects/1) for more info.
 
