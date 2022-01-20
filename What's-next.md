@@ -8,7 +8,7 @@ The goal is to enable levels of efficiency that aren't possible using today's ke
 
 ## "spoken programming language"
 
-There are two aspects here: one is "programming language", and the second is "spoken ... language". Let's take each in turn.
+Let's split this one up further: "programming language", and "spoken ... language".
 
 ### "programming language"
 
