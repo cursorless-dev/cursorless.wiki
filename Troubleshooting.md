@@ -20,5 +20,5 @@ A similar ambiguity can arise if you use the default color name for `red` and th
 Most of the time you’ll mean the latter, and that is how talon will interpret the command.  But occasionally you’ll want the former.  As above, you have a few options:
 
 - **Option 1**: pause after `"clear red"` so that it is broken into two separate command phrases `"clear red"`, then `"air"`
-- **Option 2**: change `r` to be eg `"risk"` or `"ram"` in your talon alphabet to avoid the conflict
+- **Option 2**: change `r` to be eg `"risk"` or `"ram"` in your [talon alphabet](https://github.com/knausj85/knausj_talon/blob/d57d65ae65a4b2d542ccfe44bc369569d46479c5/code/keys.py#L6) to avoid the conflict
 - **Option 3**: map a `then: skip()` command as above.  Then when you actually want the first behaviour, you’ll say `"clear red then air"`
