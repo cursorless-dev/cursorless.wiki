@@ -22,3 +22,9 @@ Most of the time you’ll mean the latter, and that is how talon will interpret 
 - **Option 1**: pause after `"clear red"` so that it is broken into two separate command phrases `"clear red"`, then `"air"`
 - **Option 2**: change `r` to be eg `"risk"` or `"ram"` in your [talon alphabet](https://github.com/knausj85/knausj_talon/blob/d57d65ae65a4b2d542ccfe44bc369569d46479c5/code/keys.py#L6) to avoid the conflict
 - **Option 3**: map a `then: skip()` command as above.  Then when you actually want the first behaviour, you’ll say `"clear red then air"`
+
+### When a variable is grayed out, the red hat looks pink
+
+When you have an unused variable, VSCode will make it semi-transparent.  Unfortunately, this transparency also applies to any cursorless hats over the variable, so if you are using a light background, then any red hat on the variable will be blended with the light background and look pink.  We have filed [an issue](https://github.com/microsoft/vscode/issues/138986) with VSCode to fix this one, but it might be a while.
+
+In the meantime, your best bet is probably to disable the pink hat and instead enable `userColor1`, which has a default voice command of `"navy"`. To do so, search for `cursorless.hatEnablement.colors` in your VSCode settings, and uncheck the box next to `pink` and check the one next to `userColor1`.  Then when you pull up the cheatsheet you should see that `"pink"` has been replaced by `"navy"`, and a new navy hat color should show up in your editor instead of pink.
