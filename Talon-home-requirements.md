@@ -8,6 +8,7 @@ Cursorless won't work at all unless you have the following:
 
 * [Vscode command client](https://github.com/pokey/talon-vscode-command-client) (also included in knausj under [`apps/vscode/command_client`](https://github.com/knausj85/knausj_talon/tree/master/apps/vscode/command_client))
 * capture: [<user.any_alphanumeric_key>](https://github.com/knausj85/knausj_talon/blob/c80cf0f9495b0b8b4594764e827e1355101ca2ba/code/keys.py#L76)
+* app: [vscode](https://github.com/knausj85/knausj_talon/blob/d57d65ae65a4b2d542ccfe44bc369569d46479c5/apps/vscode/vscode.py#L8)
 
 ## Action-specific requirements
 
