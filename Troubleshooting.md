@@ -28,3 +28,7 @@ Most of the time you’ll mean the latter, and that is how talon will interpret 
 When you have an unused variable, VSCode will make it semi-transparent.  Unfortunately, this transparency also applies to any cursorless hats over the variable, so if you are using a light background, then any red hat on the variable will be blended with the light background and look pink.  We have filed [an issue](https://github.com/microsoft/vscode/issues/138986) with VSCode to fix this one, but it might be a while.
 
 In the meantime, your best bet is probably to disable the pink hat and instead enable `userColor1`, which has a default voice command of `"navy"`. To do so, search for `cursorless.hatEnablement.colors` in your VSCode settings, and uncheck the box next to `pink` and check the one next to `userColor1`.  Then when you pull up the cheatsheet you should see that `"pink"` has been replaced by `"navy"`, and a new navy hat color should show up in your editor instead of pink.
+
+### Decorations don't scale with editor zoom
+
+If you're seeing something like https://github.com/cursorless-dev/cursorless-vscode/issues/78, see https://github.com/cursorless-dev/cursorless-vscode/issues/78#issuecomment-1050138601
