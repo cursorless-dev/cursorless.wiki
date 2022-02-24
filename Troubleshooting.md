@@ -31,4 +31,4 @@ In the meantime, your best bet is probably to disable the pink hat and instead e
 
 ### Decorations don't scale with editor zoom
 
-If you're seeing something like https://github.com/cursorless-dev/cursorless-vscode/issues/78, see https://github.com/cursorless-dev/cursorless-vscode/issues/78#issuecomment-1050138601
+If you're seeing something like https://github.com/cursorless-dev/cursorless-vscode/issues/78, see https://github.com/cursorless-dev/cursorless-vscode/issues/78#issuecomment-1050052641
