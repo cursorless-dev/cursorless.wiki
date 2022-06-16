@@ -10,3 +10,11 @@ Just a place to share hat colors that work well for you
         "pink": "#FE7F9C",
         "yellow": "#E5C02C",
 ```
+
+## Greyscale for Night Owl theme
+Reduces visual stimulation & should be compatible with most color blindness types. Replace whichever colors you want with the bright/dark, turn off the rest, and then modify the spoken forms of the colors you picked. 
+```
+        "default": "#848384",
+        "bright": "#ffffff",
+        "dark": "#333333",
+```
