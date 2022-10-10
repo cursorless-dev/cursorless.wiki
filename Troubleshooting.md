@@ -32,3 +32,7 @@ In the meantime, your best bet is probably to disable the pink hat and instead e
 ### Decorations don't scale with editor zoom
 
 If you're seeing something like https://github.com/cursorless-dev/cursorless-vscode/issues/78, see https://github.com/cursorless-dev/cursorless-vscode/issues/78#issuecomment-1050052641
+
+## Custom `<number_small>` capture is not being used by Cursorless
+
+If you have a custom `<number_small>` capture, and you'd like Cursorless to use it for eg `"row"` commands and ordinals, you can enable the `user.cursorless_custom_number_small` tag.  See https://github.com/cursorless-dev/cursorless/issues/1021 for why we override `<number_small>` by default.
