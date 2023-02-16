@@ -1,1 +1,1 @@
-Welcome to the cursorless-vscode wiki!
+Welcome to the Cursorless wiki!  The [main docs hub](https://www.cursorless.org/docs/) is the best place to start for learning about Cursorless, but we use this wiki for various semi-official pages related to Cursorless.  See the side bar.
