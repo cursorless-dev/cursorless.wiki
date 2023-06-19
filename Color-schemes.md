@@ -22,6 +22,9 @@ Reduces visual stimulation & should be compatible with most color blindness type
 ## Rykarn's colors
 
 ### Dark theme
+
+![image](https://github.com/cursorless-dev/cursorless/assets/2196226/acfd5663-6ce2-4506-a83c-26b253b2ba71)
+
 Works well with the Nord Deep theme. `userColor1`  and `userColor2` are mapped to the spoken forms `navy` and `sky` respectively. Effort has been spent on making the colors differ also in luminance, in particular to help make the difference between blue and green easier to perceive.
 
 ```
@@ -35,14 +38,17 @@ Works well with the Nord Deep theme. `userColor1`  and `userColor2` are mapped t
 ```
 
 ### Light theme
+
+![image](https://github.com/cursorless-dev/cursorless/assets/2196226/262f6efb-c497-4a78-b287-23cfac5358ee)
+
 Works well with the Nord Light theme.
 
 ```
-        "default": "#858190",
-        "blue": "#284ae3",
-        "green": "#44aa67",
-        "red": "#a00D08",
-        "pink": "#ff97cf",
-        "userColor1": "#ca10ff",
-        "userColor2": "#88eeee"
+        "blue": "#388aff",
+        "green": "#64ba57",
+        "red": "#c02D28",
+        "pink": "#ff8cca",
+        "yellow": "#fdd66b",
+        "userColor1": "#8a00ff",
+        "userColor2": "#aaffff"
 ```
