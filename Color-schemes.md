@@ -18,3 +18,31 @@ Reduces visual stimulation & should be compatible with most color blindness type
         "bright": "#ffffff",
         "dark": "#333333",
 ```
+
+## Rykarn's colors
+
+### Dark theme
+Works well with the Nord Deep theme. `userColor1`  and `userColor2` are mapped to the spoken forms `navy` and `sky` respectively. Effort has been spent on making the colors differ also in luminance, in particular to help make the difference between blue and green easier to perceive.
+
+```
+        "blue": "#388aff",
+        "green": "#64ba57",
+        "red": "#c02D28",
+        "pink": "#ff8cca",
+        "yellow": "#fdd66b",
+        "userColor1": "#8a00ff",
+        "userColor2": "#aaffff"
+```
+
+### Light theme
+Works well with the Nord Light theme.
+
+```
+        "default": "#858190",
+        "blue": "#284ae3",
+        "green": "#44aa67",
+        "red": "#c02D28",
+        "pink": "#ff97cf",
+        "userColor1": "#ba00ff",
+        "userColor2": "#88eeee"
+```
