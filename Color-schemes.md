@@ -44,5 +44,5 @@ Works well with the Nord Light theme.
         "red": "#c02D28",
         "pink": "#ff97cf",
         "userColor1": "#ba00ff",
-        "userColor2": "#88eeee"
+        "userColor2": "#88eeee"](https://github.com/cursorless-dev/cursorless/wiki/Color-schemes)
 ```
