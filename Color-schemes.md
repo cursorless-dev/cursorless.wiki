@@ -52,3 +52,19 @@ Works well with the Nord Light theme.
         "userColor1": "#8a00ff",
         "userColor2": "#aaffff"
 ```
+
+## Andreas colors
+
+### Light theme
+
+![image](https://github.com/cursorless-dev/cursorless/assets/3511326/7a64c30c-1c50-474e-863c-13bbdeddb2f2)
+
+
+```json
+"default": "hsl(250, 0%, 50%)",
+"red": "hsl(0, 100%, 50%)",
+"green": "hsl(120, 60%, 40%)",
+"blue": "hsl(215, 100%, 50%)",
+"pink": "hsl(295, 100%, 50%)",
+"yellow": "hsl(40, 90%, 50%)",
+```
