@@ -6,7 +6,7 @@ For the most part, Go is like any other Cursorless-supported language, and the f
 
 ## Maps and lists
 
-Cursorless considers any composite literal that contains any indexed element to be a map. That includes maps (`map[string]int{"a": 2}`, structs using field names (`T{a: 2}`), and arrays and structs with numeric indices (`[256]bool{58: true}`). It also includes `{}`.
+Cursorless considers any composite literal that contains any indexed element to be a map. That includes maps (`map[string]int{"a": 2}`), structs using field names (`T{a: 2}`), and arrays and structs with numeric indices (`[256]bool{58: true}`). It also includes `{}`.
 
 Similarly, Cursorless considers any composite literal that contains any non-indexed element to be a list. That includes slices and arrays (`[]int{2}` and structs not using field names (`T{2}`). It also includes `{}`.
 
