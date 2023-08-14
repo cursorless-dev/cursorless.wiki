@@ -1,4 +1,4 @@
-This page is dedicated to recommendations that are often given to new curseless users that are not directly tied to curseless.
+This page is dedicated to recommendations that are often given to new Cursorless users, but which are not directly tied to Cursorless.
 
 * Add a "numb" or "number" prefix [the Talon community number command](https://github.com/talonhub/community/blob/468fb16392e6a9907cb98e2526c1e5cbf3b5fc8d/core/numbers/numbers.talon).
 
