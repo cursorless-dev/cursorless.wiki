@@ -4,3 +4,4 @@ This page is dedicated to recommendations that are often given to new Cursorless
 
 * Set up VSCode to show "Find all" results in an editor rather than a sidebar. The setting is `"search.mode": "reuseEditor"`, or search for "search" in the settings UI.
 
+* Add a `then` command to split Cursorless commands. If you want the command `"post line air"` to be interpreted as `post line` followed by `air` you can add `then: skip()` to a Talon file and then say `"post line then air"`.
