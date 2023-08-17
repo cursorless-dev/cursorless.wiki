@@ -14,6 +14,6 @@ For the rationale, see: https://github.com/cursorless-dev/cursorless/blob/458804
 
 ## Funk and lambda
 
-Funk refers to any func or method, generic or not, including both declared and anonymous ones. Lambda only refers to anonymous functions. 
+Funk refers to any func or method, generic or not, including both declared (`func f() {}`) and anonymous ones (`_ = func(){}` or `go func(){}`). Lambda only refers to anonymous functions.
 
 For a discussion, see: https://github.com/cursorless-dev/cursorless/pull/1756
