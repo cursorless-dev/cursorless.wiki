@@ -10,6 +10,10 @@ Cursorless considers any composite literal that contains any indexed element to 
 
 Similarly, Cursorless considers any composite literal that contains any non-indexed element to be a list. That includes slices and arrays (`[]int{2}` and structs not using field names (`T{2}`). It also includes `{}`.
 
-For more on the rationale, see:
+For the rationale, see: https://github.com/cursorless-dev/cursorless/blob/4588044dcc0d73d5507ff0cbf1dcd2ea988ffd6b/queries/go.scm#L39-L78
 
-https://github.com/cursorless-dev/cursorless/blob/4588044dcc0d73d5507ff0cbf1dcd2ea988ffd6b/queries/go.scm#L39-L78
+## Funk and lambda
+
+Funk refers to any func or method, generic or not, including both declared and anonymous ones. Lambda only refers to anonymous functions. 
+
+For a discussion, see: https://github.com/cursorless-dev/cursorless/pull/1756
