@@ -1,4 +1,4 @@
-Just a place to share hat colors that work well for you
+Just a place to share hat colors that work well for you, using [hat-test.txt](https://github.com/cursorless-dev/cursorless/blob/main/data/playground/hat-test.txt).
 
 ## Colors to work with (and without) f.lux in dark mode
 
