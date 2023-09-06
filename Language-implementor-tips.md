@@ -10,5 +10,5 @@ This page is odds-and-ends notes for new folks implementing a new language or mi
 * Think about comments as you define scopes.
 * Read https://github.com/cursorless-dev/cursorless/issues/1742, as it has useful information
 * Use not just `visualize <scope>` but also `visualize iteration <scope>` and `visualize removal <scope>`
-* The removal range is defined as a series of fallbacks: `.removal` if it exists (rare), `.leading` if non-empty, `.trailing` if non-empty, then just the range itself.
+* The removal range is defined as a series of fallbacks: `.removal` if it exists (rare), `.trailing` if non-empty, `.leading` if non-empty, then just the content range itself.
 * The treesitter query language only supports three captures for any given matched node. After that it silently ignores any captures you write! To work around this, you can duplicate the query.
