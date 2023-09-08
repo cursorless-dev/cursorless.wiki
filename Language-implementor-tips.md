@@ -2,7 +2,7 @@ This page is odds-and-ends notes for new folks implementing a new language or mi
 
 * Sending small PRs is preferred. Make incremental progress.
 * The scope visualizer supports hot reloading.
-* Make good use of data/playground. Don't be shy about it. It'll help other folks in the future.
+* Make good use of [data/playground](https://github.com/cursorless-dev/cursorless/tree/main/data/playground). Don't be shy about it. It'll help other folks in the future.
 * In a PR description, `[x]` means "done", `[ ]` means "not done yet", and `[/]` means "N/A (not applicable)"
 * Attending meetups is strongly recommended. It's a great place to get questions about behavior answered.
 * In a map/list, `"take item comma"` takes the items on both sides of the comma. Surprising, but intentional.
