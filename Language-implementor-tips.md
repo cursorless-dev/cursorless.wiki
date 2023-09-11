@@ -12,3 +12,4 @@ This page is odds-and-ends notes for new folks implementing a new language or mi
 * Use not just `visualize <scope>` but also `visualize iteration <scope>` and `visualize removal <scope>`
 * The removal range is defined as a series of fallbacks: `.removal` if it exists (rare), `.trailing` if non-empty, `.leading` if non-empty, then just the content range itself.
 * The treesitter query language only supports three captures for any given matched node. After that it silently ignores any captures you write! To work around this, you can duplicate the query.
+* To have the extension maintain open files across test runs, open a workspace (any workspace!) in it, and then open the files you want within that workspace window.
