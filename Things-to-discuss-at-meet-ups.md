@@ -1,2 +1,0 @@
-- [ ] https://github.com/cursorless-dev/cursorless/pull/1128#discussion_r1022865245
-- [x] https://github.com/pokey/cursorless-vscode/issues/442
