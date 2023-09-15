@@ -7,4 +7,4 @@ slurp,paredit.slurpSexpForward
 barf,paredit.barfSexpForward
 ```
 
-That will enable you say eg `"slurp air"`, `"barf bat and cap"`, etc to apply Calva's "slurp" and "barf" commands to cursorless targets
+That will enable you say eg `"slurp air"`, `"barf bat and cap"`, etc to apply Calva's "slurp" and "barf" commands to cursorless targets. If there are other Calva commands you want to add as well, you can have a look at [this video 🎬](https://youtu.be/oWUJyDgz63k?si=mw-KPhjFoqbcgGOp) on how to find command IDs for commands you use.
