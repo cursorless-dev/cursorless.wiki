@@ -4,6 +4,7 @@ This page is odds-and-ends notes for new folks implementing a new language or mi
 * The scope visualizer supports hot reloading.
 * Make good use of [data/playground](https://github.com/cursorless-dev/cursorless/tree/main/data/playground). Don't be shy about it. It'll help other folks in the future.
 * In a PR description, `[x]` means "done", `[ ]` means "not done yet", and `[-]` means "N/A (not applicable)"
+* Include screenshots of visualizations in your PR to help reviewers
 * Attending meetups is strongly recommended. It's a great place to get questions about behavior answered.
 * In a map/list, `"take item comma"` takes the items on both sides of the comma. Surprising, but semi-intentional. If your implementation throws a no scope error for `"take item comma"`, that is fine too
 * Note that you often don't need to implement `"item"`, as we have a default implementation that works for most cases
