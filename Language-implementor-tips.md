@@ -18,3 +18,4 @@ This page is odds-and-ends notes for new folks implementing a new language or mi
   * then just the content range itself.
 * The tree-sitter query language only supports three captures attached to any given matched node. After that it silently ignores any captures you write! For example, the pattern `(aaa) @bbb @ccc @ddd @eee` will silently ignore the `@eee` capture. To work around this, you can duplicate the query, eg `(aaa) @bbb @ccc @ddd (aaa) @eee`
 * To have the extension maintain open files across test runs, open a workspace (any workspace!) in it, and then open the files you want within that workspace window. Note that the files you open don't even need to be in the given workspace
+* The special scope handler comment syntax for `.scm` files, which you'll see are prefixed with `!`'s and `!!`, is documented here https://github.com/cursorless-dev/cursorless/issues/1524 . 
