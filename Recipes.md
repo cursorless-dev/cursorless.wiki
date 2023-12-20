@@ -1,6 +1,6 @@
 This page tracks common voice commands / actions built using the Cursorless Talon API.
 
-# `"google scout <target>"`
+## `"google scout <target>"`
 
 ```talon
 {user.search_engine} scout <user.cursorless_target>:
