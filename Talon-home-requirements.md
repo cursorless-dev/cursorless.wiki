@@ -20,3 +20,7 @@ There are a couple Cursorless actions which have their own requirements.  If you
 ### "format camel"
 * capture: [<user.formatters>](https://github.com/knausj85/knausj_talon/blob/c80cf0f9495b0b8b4594764e827e1355101ca2ba/code/formatters.py#L177)
 * action: [actions.user.reformat_text(text: str, formatters: str) -> str](https://github.com/knausj85/knausj_talon/blob/c80cf0f9495b0b8b4594764e827e1355101ca2ba/code/formatters.py#L272)
+
+## Modifier-specific requirements
+
+* ordinal scopes (eg `"first token"`): [<user.ordinals_small>](https://github.com/talonhub/community/blob/54ce69d2fb6ba1ed44759a14daad9ceef933323c/core/numbers/ordinals.py#L85)
