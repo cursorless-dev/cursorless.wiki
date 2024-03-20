@@ -23,4 +23,6 @@ There are a couple Cursorless actions which have their own requirements.  If you
 
 ## Modifier-specific requirements
 
-* ordinal scopes (eg `"first token"`): [<user.ordinals_small>](https://github.com/talonhub/community/blob/54ce69d2fb6ba1ed44759a14daad9ceef933323c/core/numbers/ordinals.py#L85)
+### ordinal scopes,eg `"first token"`
+
+* capture: [<user.ordinals_small>](https://github.com/talonhub/community/blob/54ce69d2fb6ba1ed44759a14daad9ceef933323c/core/numbers/ordinals.py#L85)
