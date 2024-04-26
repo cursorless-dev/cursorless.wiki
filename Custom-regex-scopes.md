@@ -15,3 +15,5 @@ Command `visualize dotted` with the following scope type `dotted,"[\w.]+"`
 |---|---|---|
 |dotted|<pre lang="regex">"[-\w.]+"      </pre>|Matches dotted expression such as `one.two.three`|
 
+>[!NOTE]
+>Feel free to add your own examples here.
