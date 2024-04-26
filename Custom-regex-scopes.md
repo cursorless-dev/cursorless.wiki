@@ -1,4 +1,4 @@
-You can define custom scopes in `cursorless-settings\experimental\regex_scope_types.csv`
+You can define custom scopes in `user/cursorless-settings/experimental/regex_scope_types.csv`
 
 > [!TIP]
 > Use `visualize [scope]` to see a live preview of the regex scope (must save `regex_scope_types.csv` to see changes)
