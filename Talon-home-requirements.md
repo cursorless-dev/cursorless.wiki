@@ -12,8 +12,6 @@ Cursorless won't work at all unless you have the following:
 
 ## Action-specific requirements
 
-There are a couple Cursorless actions which have their own requirements.  If you don't have the following, cursorless will still work fine, you just won't be able to use the given action.
-
 ### "phones"
 * action: [actions.user.homophones_get(word: str) -> list[str]](https://github.com/talonhub/community/blob/c80cf0f9495b0b8b4594764e827e1355101ca2ba/code/homophones.py#L198)
 
@@ -23,6 +21,10 @@ There are a couple Cursorless actions which have their own requirements.  If you
 
 ## Modifier-specific requirements
 
+### n-th scopes, eg `"two tokens"`
+
+* capture: [<number_small>](https://github.com/talonhub/community/blob/7e90a2ee91bc6e9e54b76bd5b4d4b9274372bdc3/core/numbers/numbers.py#L292-L294)
+
 ### ordinal scopes, eg `"first token"`
 
-* capture: [<user.ordinals_small>](https://github.com/talonhub/community/blob/54ce69d2fb6ba1ed44759a14daad9ceef933323c/core/numbers/ordinals.py#L85)
+* capture: [<user.ordinals_small>](https://github.com/talonhub/community/blob/7e90a2ee91bc6e9e54b76bd5b4d4b9274372bdc3/core/numbers/ordinals.py#L69-L72)
