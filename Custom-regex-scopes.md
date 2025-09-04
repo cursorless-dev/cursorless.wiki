@@ -11,7 +11,7 @@ Reference: https://www.cursorless.org/docs/user/customization/#experimental-curs
 |inside math|<pre lang="regex">"[^$]*"</pre>|Matches interior of a latex inlined math expression | `e^{\pi i}=-1`|
 | chain pipe | <pre lang="regex">(?:%>%\|%<>%\|%T>%\|\|>)</pre> | Matches R pipe operators | `%>%`, `%<>%`, `%T>%`, `\|>` |
 | inside chain | <pre lang="regex">(?<=(?:%>%\|%<>%\|%T>%\|\|>)\s*)\S.*?\S(?=\s*(?:%>%\|%<>%\|%T>%\|\|>))</pre> | Matches content between pipe operators in R chains | `filter(x > 0)` |
-| head chain | <pre lang="regex">(?<=(?:%>%\|%<>%\|%T>%\|\|>)\s*)\S[^|%\n]*</pre> | Matches content from current position until next pipe operator  | `mutate(y = x * 2) %>%` |
+| head chain | <pre lang="regex">(?<=(?:%>%\|%<>%\|%T>%\|\|>)\s*)\S[^\|%\n]*</pre> | Matches content from current position until next pipe operator  | `mutate(y = x * 2) %>%` |
 | tail chain | <pre lang="regex">\S.*?\S?(?=\s*(?:%>%\|%<>%\|%T>%\|\|>))</pre> | Matches content from pipe until current position | ` %>% filter(x > 0)` |
 
 
