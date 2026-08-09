@@ -12,7 +12,7 @@ Due to the way that cursorless allows you to omit marks (eg `"take funk"` instea
 
 #### `"red"`
 
-A similar ambiguity can arise if you use the default color name for `red` and the default letter name for `r` mapped in knausj, both of which are `"red"`.  In this case, if you say `"clear red air"`, it could be interpreted as either of the following:
+A similar ambiguity can arise if you use the default color name for `red` and the default letter name for `r` mapped in community, both of which are `"red"`.  In this case, if you say `"clear red air"`, it could be interpreted as either of the following:
 
 * `"clear red"` (referring to token with a gray hat over `r`), followed by `"air"` (to type the letter `a`), or
 * `"clear red air"` (referring to the red hat over an `a`).
@@ -20,7 +20,7 @@ A similar ambiguity can arise if you use the default color name for `red` and th
 Most of the time you’ll mean the latter, and that is how talon will interpret the command.  But occasionally you’ll want the former.  As above, you have a few options:
 
 - **Option 1**: pause after `"clear red"` so that it is broken into two separate command phrases `"clear red"`, then `"air"`
-- **Option 2**: change `r` to be eg `"risk"` or `"ram"` in your [talon alphabet](https://github.com/knausj85/knausj_talon/blob/d57d65ae65a4b2d542ccfe44bc369569d46479c5/code/keys.py#L6) to avoid the conflict
+- **Option 2**: change `r` to be eg `"risk"` or `"ram"` in your [talon alphabet](https://github.com/talonhub/community/blob/f4cab180efc41bfd4be073079df716130967349e/core/keys/letter.talon-list#L23) to avoid the conflict
 - **Option 3**: map a `then: skip()` command as above.  Then when you actually want the first behaviour, you’ll say `"clear red then air"`
 
 ### When a variable is grayed out, the red hat looks pink
